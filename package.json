@@ -1,6 +1,6 @@
 {
   "name": "@subsquid/cli",
-  "description": "squid cli tool",
+  "description": "Command-line tool for building and deploying Squid SDK indexers to SQD Cloud",
   "version": "3.3.5",
   "license": "GPL-3.0-or-later",
   "repository": {
@@ -50,7 +50,7 @@
       "command_not_found": "./lib/hooks/command_not_found"
     }
   },
-  "homepage": "https://www.subsquid.io/",
+  "homepage": "https://docs.sqd.dev/en/cloud/reference/cli",
   "scripts": {
     "build": "rm -rf lib && tsc",
     "dev": "./bin/dev.js",
